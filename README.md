@@ -1,1 +1,1 @@
-# polar-bookshop
+# the-human-bookshop
